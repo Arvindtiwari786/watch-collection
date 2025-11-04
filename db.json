@@ -1,0 +1,260 @@
+{
+  "products": [
+    {
+      "id": "0354",
+      "name": "fatrack analog heigh quality watch",
+      "brand": "Sonata",
+      "category": "male",
+      "price": "12000",
+      "images": "http://res.cloudinary.com/dyfr12jd5/image/upload/v1757598807/sllhccbswgvinf01zqjq.jpg"
+    },
+    {
+      "id": "0a6b",
+      "name": "digital watch",
+      "brand": "Fossil",
+      "category": "male",
+      "price": "1222",
+      "images": "http://res.cloudinary.com/dcchrvgif/image/upload/v1757930759/mwbnahhbwkldoznpmwcf.jpg"
+    },
+    {
+      "id": "63fe",
+      "name": "Analog Watch - For Men",
+      "category": "male",
+      "brand": "Sonata",
+      "price": "1199",
+      "images": "http://res.cloudinary.com/dcchrvgif/image/upload/v1758002891/abhntmqafnfdgxnirvw6.webp"
+    },
+    {
+      "id": "a77c",
+      "name": "A Metronaut Brand Analog-Digital Watch",
+      "category": "male",
+      "brand": "Fossil",
+      "price": "999",
+      "images": "http://res.cloudinary.com/dcchrvgif/image/upload/v1758002970/vrsahvbuxtzm0p34vmgg.webp"
+    },
+    {
+      "id": "ec94",
+      "name": "A Metronaut Brand Analog-Digital Watch",
+      "category": "male",
+      "brand": "Fossil",
+      "price": "999",
+      "images": "http://res.cloudinary.com/dcchrvgif/image/upload/v1758003004/e5ofn7ejupgdrj48ueie.webp"
+    },
+    {
+      "id": "1b10",
+      "name": "Tees Analog Watch",
+      "category": "male",
+      "brand": "Fossil",
+      "price": "9999",
+      "images": "http://res.cloudinary.com/dcchrvgif/image/upload/v1758003060/zxu4tffhtps922p392qx.webp"
+    },
+    {
+      "id": "afa7",
+      "name": "Stunners 6.0 Analog Watch",
+      "category": "male",
+      "brand": "Fossil",
+      "price": "1099",
+      "images": "http://res.cloudinary.com/dcchrvgif/image/upload/v1758003088/n8mgzfqx3df5m3pinino.webp"
+    },
+    {
+      "id": "91f1",
+      "name": "Minimalists Analog Watch ",
+      "category": "male",
+      "brand": "Fossil",
+      "price": "1099",
+      "images": "http://res.cloudinary.com/dcchrvgif/image/upload/v1758003127/jsr6qyjipof54jpudjql.webp"
+    },
+    {
+      "id": "5227",
+      "name": "Tees Urbanique Analog Watch",
+      "category": "male",
+      "brand": "Fossil",
+      "price": "1099",
+      "images": "http://res.cloudinary.com/dcchrvgif/image/upload/v1758003183/jrgw8ntmizi2kwfceqfh.webp"
+    },
+    {
+      "id": "f09b",
+      "name": "Neon Analog Watch",
+      "category": "male",
+      "brand": "Fossil",
+      "price": "1000",
+      "images": "http://res.cloudinary.com/dcchrvgif/image/upload/v1758003765/njlsbntz1gsvoyarfkmt.webp"
+    },
+    {
+      "id": "4515",
+      "name": "SF Vigour Multifunctional Sports Analog-Digital Watch ",
+      "category": "male",
+      "brand": "Fossil",
+      "price": "10000",
+      "images": "http://res.cloudinary.com/dcchrvgif/image/upload/v1758003811/smc8qhikfwfdrldykakk.webp"
+    },
+    {
+      "id": "d565",
+      "name": "watch",
+      "brand": "sonata",
+      "category": "disgital",
+      "price": "1222",
+      "images": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRurE27mTCL7zGgykmlR_FEkzE4MAnO3KYQpFM02VjzdTMv6zV8wmxfMfv-w6hHq2eBtFi2W75xhnTn0LcinJK8Lhu_r5GVc4sfYOfBJRs"
+    }
+  ],
+  "admin": [
+    {
+      "id": "1",
+      "adminname": "ADMIN",
+      "adminid": "admin@gmail.com",
+      "password": "admin123"
+    }
+  ],
+  "orders": [
+    {
+      "id": "534c",
+      "customer": {
+        "name": "arvind tiwari",
+        "address": "garden",
+        "pincode": "485001",
+        "mobile": "9131811925"
+      },
+      "items": [
+        {
+          "id": "0a6b",
+          "name": "digital watch",
+          "brand": "Fossil",
+          "category": "male",
+          "price": "1222",
+          "images": "http://res.cloudinary.com/dcchrvgif/image/upload/v1757930759/mwbnahhbwkldoznpmwcf.jpg",
+          "qnty": 1
+        }
+      ],
+      "createdAt": "2025-09-16T09:52:48.140Z",
+      "status": "Shipped"
+    },
+    {
+      "id": "8479",
+      "customer": {
+        "name": "arvind tiwari ",
+        "address": "garden",
+        "pincode": "485001",
+        "mobile": "9131811925"
+      },
+      "items": [
+        {
+          "id": "63fe",
+          "name": "Analog Watch - For Men",
+          "brand": "Sonata",
+          "category": "male",
+          "price": "1199",
+          "images": "http://res.cloudinary.com/dcchrvgif/image/upload/v1758002891/abhntmqafnfdgxnirvw6.webp",
+          "qnty": 1
+        }
+      ],
+      "createdAt": "2025-09-16T10:06:43.420Z",
+      "status": "Shipped"
+    },
+    {
+      "id": "493e",
+      "customer": {
+        "name": "arvind tiwari ",
+        "address": "garden",
+        "pincode": "485001",
+        "mobile": "9131811925"
+      },
+      "items": [
+        {
+          "id": "0a6b",
+          "name": "digital watch",
+          "brand": "Fossil",
+          "category": "male",
+          "price": "1222",
+          "images": "http://res.cloudinary.com/dcchrvgif/image/upload/v1757930759/mwbnahhbwkldoznpmwcf.jpg",
+          "qnty": 1
+        }
+      ],
+      "createdAt": "2025-09-16T10:07:55.863Z",
+      "status": "Accepted"
+    },
+    {
+      "id": "709d",
+      "customer": {
+        "name": "arvind tiwari ",
+        "address": "garden",
+        "pincode": "555556",
+        "mobile": "9131811925"
+      },
+      "items": [
+        {
+          "id": "1b10",
+          "name": "Tees Analog Watch",
+          "brand": "Fossil",
+          "category": "male",
+          "price": "9999",
+          "images": "http://res.cloudinary.com/dcchrvgif/image/upload/v1758003060/zxu4tffhtps922p392qx.webp",
+          "qnty": 1
+        }
+      ],
+      "createdAt": "2025-09-16T10:09:39.992Z",
+      "status": "Shipped"
+    },
+    {
+      "id": "48b5",
+      "customer": {
+        "name": "arvind tiwari",
+        "address": "bhopal",
+        "pincode": "485001",
+        "mobile": "9131811925"
+      },
+      "items": [
+        {
+          "id": "0a6b",
+          "name": "digital watch",
+          "brand": "Fossil",
+          "category": "male",
+          "price": "1222",
+          "images": "http://res.cloudinary.com/dcchrvgif/image/upload/v1757930759/mwbnahhbwkldoznpmwcf.jpg",
+          "qnty": 1
+        },
+        {
+          "id": "63fe",
+          "name": "Analog Watch - For Men",
+          "brand": "Sonata",
+          "category": "male",
+          "price": "1199",
+          "images": "http://res.cloudinary.com/dcchrvgif/image/upload/v1758002891/abhntmqafnfdgxnirvw6.webp",
+          "qnty": 1
+        }
+      ],
+      "createdAt": "2025-09-16T13:49:03.457Z",
+      "status": "Accepted"
+    },
+    {
+      "id": "ea06",
+      "customer": {
+        "name": "arvind tiwari",
+        "address": "garden",
+        "pincode": "485001",
+        "mobile": "9131811925"
+      },
+      "items": [
+        {
+          "id": "91f1",
+          "name": "Minimalists Analog Watch ",
+          "brand": "Fossil",
+          "category": "male",
+          "price": "1099",
+          "images": "http://res.cloudinary.com/dcchrvgif/image/upload/v1758003127/jsr6qyjipof54jpudjql.webp",
+          "qnty": 1
+        },
+        {
+          "id": "5227",
+          "name": "Tees Urbanique Analog Watch",
+          "brand": "Fossil",
+          "category": "male",
+          "price": "1099",
+          "images": "http://res.cloudinary.com/dcchrvgif/image/upload/v1758003183/jrgw8ntmizi2kwfceqfh.webp",
+          "qnty": 1
+        }
+      ],
+      "createdAt": "2025-09-16T13:58:38.156Z",
+      "status": "Pending"
+    }
+  ]
+}

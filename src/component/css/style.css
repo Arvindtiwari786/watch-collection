@@ -1,0 +1,71 @@
+#topNav{
+ position: sticky;
+ top: 0;
+ z-index: 1;
+ background-color:  hsl(210, 30%, 24%);
+}
+
+
+#topheader{
+    width: 100%;
+    padding: 20px;
+    background-color: #878672;
+    text-align: right;
+}
+
+#topmenu
+{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    color: black;
+}
+
+#mainmenu{
+    width: 70%;
+}
+
+h1 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: navy;
+    text-align: center;
+}
+
+#topwacthes
+{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+
+#adminheader
+{
+    width: 100%;
+    height: 100px;
+    background-color: lightblue;
+}
+
+#adminwrapper
+{
+    display: flex;
+    justify-content: space-between;
+}
+#leftmenu
+{
+    width: 15%;
+    background-color: rgb(72, 65, 65);
+    height: 500px;
+    padding: 20px;
+}
+#admindata{
+    width: 85%;
+    padding: 30px;
+}
+
+.adminmenu
+{
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
